@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About me
 
-I'm a **Full Stack Developer at Rodic Consultants**, handling **5 enterprise projects**, mostly for government clients in India and Mongolia. I own them end to end: database, APIs, UI, AI, deployment and working with the client.
+I'm a **Full Stack Developer at Rodic Consultants**, handling **5 enterprise projects**, mostly for government clients. I own them end to end: database, APIs, UI, AI, deployment and working with the client.
 
 - 🧱 Built **2 production systems from scratch**, from schema to CI/CD
 - 🤖 Bringing **self-hosted AI** into real products: assistants, an AI call centre, photo checks, OCR and speech
